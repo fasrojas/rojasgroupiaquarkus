@@ -1,0 +1,8 @@
+com\rojasgroup\controller\AnalysisResource.class
+com\rojasgroup\model\Usuario.class
+com\rojasgroup\service\Assistant.class
+com\rojasgroup\service\DataGenerator.class
+com\rojasgroup\controller\StarWarsResource.class
+com\rojasgroup\controller\UsuarioResource.class
+com\rojasgroup\service\AiAnalysisService.class
+com\rojasgroup\service\StarWarsService.class
